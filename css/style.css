@@ -37,7 +37,7 @@ a{text-decoration:none;color:inherit}
   text-decoration:none;
   color:#fff;
 }
-.logo-img{width:42px;height:42px;object-fit:contain;border-radius:10px;flex-shrink:0}
+.logo-img{width:36px;height:36px;object-fit:contain;border-radius:9px;flex-shrink:0}
 .logo-txt strong{display:block;font-size:14px;font-weight:800;color:#fff;line-height:1.2}
 .logo-txt span{display:block;font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-top:1px}
 
